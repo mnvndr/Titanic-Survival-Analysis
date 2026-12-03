@@ -27,5 +27,5 @@ This project explores the Titanic passenger dataset to study factors associated 
 
 ## Author
 
-Designed by Mnvndr.
+https://github.com/mnvndr
 
